@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="ct1" cx="76%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#FB2629" stop-opacity="0.3"/>
+      <stop offset="48%" stop-color="#970102" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="800" fill="#050505"/>
+  <rect width="1280" height="800" fill="url(#ct1)"/>
+  <g transform="translate(140, 140)">
+    <rect width="1000" height="490" rx="22" fill="#0a0a0a" stroke="#F6F6F6" stroke-opacity="0.16" stroke-width="1.5"/>
+    <line x1="0" y1="54" x2="1000" y2="54" stroke="#F6F6F6" stroke-opacity="0.12"/>
+    <circle cx="30" cy="27" r="5" fill="#FB2629"/>
+    <circle cx="50" cy="27" r="5" fill="#F6F6F6" fill-opacity="0.24"/>
+    <circle cx="70" cy="27" r="5" fill="#F6F6F6" fill-opacity="0.24"/>
+    <g stroke="#F6F6F6" stroke-opacity="0.2" stroke-width="1.2">
+      <line x1="560" y1="150" x2="740" y2="210"/>
+      <line x1="740" y1="210" x2="880" y2="140"/>
+      <line x1="740" y1="210" x2="840" y2="360"/>
+      <line x1="560" y1="150" x2="620" y2="350"/>
+      <line x1="620" y1="350" x2="840" y2="360"/>
+    </g>
+    <circle cx="560" cy="150" r="8" fill="#F6F6F6"/>
+    <circle cx="740" cy="210" r="10" fill="#FB2629"/>
+    <circle cx="880" cy="140" r="6" fill="#F6F6F6" fill-opacity="0.7"/>
+    <circle cx="840" cy="360" r="8" fill="#f75817"/>
+    <circle cx="620" cy="350" r="7" fill="#F6F6F6" fill-opacity="0.6"/>
+    <g fill="#F6F6F6" fill-opacity="0.22">
+      <rect x="48" y="108" width="210" height="10" rx="4"/>
+      <rect x="48" y="138" width="320" height="10" rx="4"/>
+      <rect x="48" y="168" width="170" height="10" rx="4" fill="#FB2629" fill-opacity="0.65"/>
+      <rect x="48" y="218" width="280" height="10" rx="4"/>
+      <rect x="48" y="248" width="360" height="10" rx="4"/>
+      <rect x="48" y="278" width="240" height="10" rx="4"/>
+      <rect x="48" y="328" width="190" height="10" rx="4" fill="#f75817" fill-opacity="0.6"/>
+      <rect x="48" y="358" width="300" height="10" rx="4"/>
+    </g>
+  </g>
+  <text x="64" y="704" fill="#F6F6F6" fill-opacity="0.48" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" letter-spacing="4">CYBERGHOST ZUHAIR · WEB · AI · CYBERSECURITY</text>
+</svg>

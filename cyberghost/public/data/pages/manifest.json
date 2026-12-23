@@ -1,0 +1,213 @@
+{
+  "core": [
+    {
+      "key": "who-we-are",
+      "title": "About Zyberlane | Technology & Innovation Company",
+      "bytes": 53114
+    },
+    {
+      "key": "what-we-create",
+      "title": "What We Create | Zyberlane Technology & Innovation Company",
+      "bytes": 115038
+    },
+    {
+      "key": "our-approach",
+      "title": "Our Approach | Zyberlane Technology & Innovation Company",
+      "bytes": 33772
+    },
+    {
+      "key": "work",
+      "title": "Projects, XR & Demonstrations | Zyberlane",
+      "bytes": 114810
+    },
+    {
+      "key": "client-stories",
+      "title": "Client Stories | Zyberlane",
+      "bytes": 31209
+    },
+    {
+      "key": "contact",
+      "title": "Have an Idea? Let's Build What's Next | Zyberlane",
+      "bytes": 26537
+    },
+    {
+      "key": "privacy",
+      "title": "Privacy & Cookie Policy | Zyberlane",
+      "bytes": 7038
+    },
+    {
+      "key": "terms",
+      "title": "Terms of Service | Zyberlane",
+      "bytes": 5574
+    },
+    {
+      "key": "project-zyberlane-xr",
+      "title": "Zyberlane XR | Experimental Immersive Software",
+      "bytes": 5663
+    }
+  ],
+  "projects": [
+    {
+      "slug": "aaradhya",
+      "title": "AARADHYA \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 24",
+      "bytes": 21592
+    },
+    {
+      "slug": "aeroskys-careers",
+      "title": "Careers at Aeroskys \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 10",
+      "bytes": 25961
+    },
+    {
+      "slug": "aeroskys",
+      "title": "AeroSkys \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 02",
+      "bytes": 24078
+    },
+    {
+      "slug": "aivinci",
+      "title": "Divine Tattoo \u2014 AI studio website | ZYBERLANE",
+      "name": "Divine Tattoo",
+      "bytes": 25117
+    },
+    {
+      "slug": "derlin-haus",
+      "title": "Derlin Haus \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 04",
+      "bytes": 25855
+    },
+    {
+      "slug": "emberpost",
+      "title": "Emberpost \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 14",
+      "bytes": 23008
+    },
+    {
+      "slug": "finsmith",
+      "title": "Finsmith \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 18",
+      "bytes": 21600
+    },
+    {
+      "slug": "hidden-stories",
+      "title": "Demonstration 09 \u2014 Short-stay homes website | ZYBERLANE",
+      "name": "Demonstration 09",
+      "bytes": 21847
+    },
+    {
+      "slug": "ines-morrow",
+      "title": "Ines Morrow \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 15",
+      "bytes": 23024
+    },
+    {
+      "slug": "livecv",
+      "title": "LiveCV \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 08",
+      "bytes": 25241
+    },
+    {
+      "slug": "mahira-select",
+      "title": "Mahira Select \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 03",
+      "bytes": 20023
+    },
+    {
+      "slug": "maren-holt",
+      "title": "Maren Holt \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 16",
+      "bytes": 23444
+    },
+    {
+      "slug": "one-piece",
+      "title": "ONE PIECE \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 21",
+      "bytes": 25704
+    },
+    {
+      "slug": "saanjh",
+      "title": "SAANJH \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 22",
+      "bytes": 20410
+    },
+    {
+      "slug": "sagewell",
+      "title": "Sagewell \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 11",
+      "bytes": 24292
+    },
+    {
+      "slug": "san-media",
+      "title": "Demonstration 05 \u2014 Marketing agency website | ZYBERLANE",
+      "name": "Demonstration 05",
+      "bytes": 25590
+    },
+    {
+      "slug": "sedile",
+      "title": "Sedile \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 29",
+      "bytes": 22869
+    },
+    {
+      "slug": "siaara",
+      "title": "SIAARA by S&A \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 06",
+      "bytes": 23867
+    },
+    {
+      "slug": "tavra",
+      "title": "T\u0100VRA \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 20",
+      "bytes": 21427
+    },
+    {
+      "slug": "thenga",
+      "title": "THENGA \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 26",
+      "bytes": 25378
+    },
+    {
+      "slug": "tidings",
+      "title": "Tidings \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 13",
+      "bytes": 23448
+    },
+    {
+      "slug": "vantline",
+      "title": "Vantline \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 12",
+      "bytes": 23380
+    },
+    {
+      "slug": "velora",
+      "title": "VELORA \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 19",
+      "bytes": 21185
+    },
+    {
+      "slug": "velune",
+      "title": "V\u00c9LUNE \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 17",
+      "bytes": 24767
+    },
+    {
+      "slug": "vesper",
+      "title": "Vesper \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 25",
+      "bytes": 26697
+    },
+    {
+      "slug": "vynk",
+      "title": "Vynk Network \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 07",
+      "bytes": 24653
+    },
+    {
+      "slug": "vyrn",
+      "title": "VYRN \u2014 Website layout | ZYBERLANE",
+      "name": "Demonstration 23",
+      "bytes": 18613
+    }
+  ]
+}

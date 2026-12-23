@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="wm1" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f75817" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#970102" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="800" fill="#050505"/>
+  <rect width="1280" height="800" fill="url(#wm1)"/>
+  <g fill="#f75817">
+    <circle cx="380" cy="280" r="46" opacity="0.14"/>
+    <circle cx="520" cy="340" r="24" opacity="0.24"/>
+    <circle cx="640" cy="400" r="78" opacity="0.12"/>
+    <circle cx="760" cy="310" r="34" opacity="0.22"/>
+    <circle cx="890" cy="440" r="52" opacity="0.13"/>
+    <circle cx="480" cy="490" r="32" opacity="0.18"/>
+    <circle cx="720" cy="520" r="22" opacity="0.24"/>
+  </g>
+  <g stroke="#F6F6F6" stroke-opacity="0.18" stroke-width="1">
+    <path d="M260 240 Q640 420, 1020 240"/>
+    <path d="M260 560 Q640 380, 1020 560"/>
+    <circle cx="640" cy="400" r="220" stroke-dasharray="2 10"/>
+  </g>
+  <g fill="#FFE0C2" opacity="0.7">
+    <circle cx="400" cy="300" r="2.5"/><circle cx="480" cy="330" r="2"/><circle cx="560" cy="355" r="2.5"/>
+    <circle cx="640" cy="365" r="3"/><circle cx="720" cy="355" r="2.5"/><circle cx="800" cy="330" r="2"/><circle cx="880" cy="300" r="2.5"/>
+    <circle cx="400" cy="500" r="2.5"/><circle cx="480" cy="470" r="2"/><circle cx="560" cy="445" r="2.5"/>
+    <circle cx="640" cy="435" r="3"/><circle cx="720" cy="445" r="2.5"/><circle cx="800" cy="470" r="2"/><circle cx="880" cy="500" r="2.5"/>
+  </g>
+  <text x="64" y="704" fill="#F6F6F6" fill-opacity="0.48" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" letter-spacing="4">WEDDINGS · ENGAGEMENTS · WALIMAH · EVENTS</text>
+</svg>

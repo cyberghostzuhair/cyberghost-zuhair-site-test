@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="62%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FB2629" stop-opacity="0.45"/>
+      <stop offset="38%" stop-color="#970102" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="l1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FB2629" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="#050505"/>
+  <rect width="1280" height="800" fill="url(#g1)"/>
+  <g stroke="url(#l1)" stroke-width="1.2">
+    <path d="M-80 620 C220 510, 420 680, 680 480 S1080 260, 1360 320"/>
+    <path d="M-80 570 C240 460, 440 620, 700 430 S1080 210, 1360 270" opacity="0.8"/>
+    <path d="M-80 520 C260 410, 460 560, 720 380 S1080 160, 1360 220" opacity="0.65"/>
+    <path d="M-80 470 C280 360, 480 500, 740 330 S1080 110, 1360 170" opacity="0.5"/>
+    <path d="M-80 670 C200 560, 400 730, 660 530 S1080 310, 1360 370" opacity="0.6"/>
+    <path d="M-80 720 C180 610, 380 780, 640 580 S1080 360, 1360 420" opacity="0.35"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.16" stroke-width="1">
+    <circle cx="640" cy="400" r="170" stroke-dasharray="4 8"/>
+    <circle cx="640" cy="400" r="88"/>
+    <path d="M640 190 v36 M640 574 v36 M430 400 h36 M814 400 h36"/>
+    <path d="M64 64 h36 M64 64 v36 M1216 64 h-36 M1216 64 v36 M64 736 h36 M64 736 v-36 M1216 736 h-36 M1216 736 v-36"/>
+  </g>
+  <circle cx="640" cy="400" r="4.5" fill="#FB2629"/>
+  <text x="64" y="704" fill="#F6F6F6" fill-opacity="0.48" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" letter-spacing="4">SKYGHOST ZUHAIR · AERIAL CINEMATOGRAPHY</text>
+  <text x="1216" y="102" text-anchor="end" fill="#F6F6F6" fill-opacity="0.42" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" letter-spacing="3">DJI MINI 5 PRO · 4K</text>
+</svg>

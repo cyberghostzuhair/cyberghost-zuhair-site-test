@@ -1,0 +1,210 @@
+/* Shared editorial utility classes matching the Zyberlane visual language */
+.cg-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.cg-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #FB2629;
+  display: inline-block;
+  flex-shrink: 0;
+  box-shadow: 0 0 12px rgba(251, 38, 41, 0.55);
+}
+
+.cg-h1 {
+  font-size: clamp(40px, 6.2vw, 84px);
+  font-weight: 600;
+  line-height: 0.96;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.cg-h2 {
+  font-size: clamp(32px, 4.4vw, 58px);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.cg-lead {
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.55;
+  letter-spacing: -0.015em;
+  opacity: 0.78;
+}
+
+.cg-card {
+  background: #0d0d0d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.cg-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.cg-card:hover img {
+  transform: scale(1.04);
+}
+
+.cg-card--light {
+  background: #f2f2f2;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 28px;
+  color: #0b0b0b;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.cg-card--light:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 0, 0, 0.22);
+}
+
+.cg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 14px;
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.25s ease, opacity 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.cg-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cg-btn--light {
+  background: #f4f4f2;
+  color: #0b0b0b;
+  border: 1px solid #f4f4f2;
+}
+
+.cg-btn--dark {
+  background: #0b0b0b;
+  color: #f4f4f2;
+  border: 1px solid #0b0b0b;
+}
+
+.cg-btn--red {
+  background: #FB2629;
+  color: #fff;
+  border: 1px solid #FB2629;
+}
+
+.cg-btn--outline {
+  background: transparent;
+  color: #f4f4f2;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.cg-btn--outline:hover {
+  border-color: rgba(255, 255, 255, 0.52);
+}
+
+.cg-btn--outline-dark {
+  background: transparent;
+  color: #0b0b0b;
+  border: 1px solid rgba(0, 0, 0, 0.22);
+}
+
+.cg-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(244, 244, 242, 0.88);
+}
+
+.cg-chip--light {
+  border-color: rgba(0, 0, 0, 0.14);
+  background: rgba(0, 0, 0, 0.04);
+  color: rgba(11, 11, 11, 0.86);
+}
+
+.cg-page-hero {
+  padding: clamp(132px, 14vw, 176px) 0 clamp(56px, 7vw, 96px);
+  background: #000;
+  color: #f4f4f2;
+  position: relative;
+  overflow: hidden;
+}
+
+.cg-page-hero::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1100px, 120vw);
+  height: 460px;
+  background: radial-gradient(ellipse at 50% 35%, rgba(251, 38, 41, 0.12) 0%, rgba(151, 1, 2, 0.05) 45%, transparent 72%);
+  pointer-events: none;
+}
+
+.cg-sheet {
+  position: relative;
+  z-index: 2;
+  background: #0b0b0b;
+  color: #f4f4f2;
+  border-radius: clamp(32px, 5vw, 88px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: clamp(56px, 7vw, 112px) clamp(20px, 5vw, 72px);
+}
+
+.cg-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 13px 15px;
+  color: #f4f4f2;
+  font-size: 14.5px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cg-input:focus {
+  border-color: #FB2629;
+  box-shadow: 0 0 0 3px rgba(251, 38, 41, 0.18);
+}
+
+.cg-input option {
+  background: #111;
+  color: #f4f4f2;
+}
+
+.cg-services-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 767.98px) {
+  .cg-services-2x2 {
+    grid-template-columns: 1fr;
+  }
+}
